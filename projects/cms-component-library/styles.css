@@ -285,20 +285,20 @@ footer {
   font-size: 14px;
 }
 
-/* ===== Snippet Documentation ===== */
-.snippet-doc {
+/* ===== Component Documentation ===== */
+.component-doc {
   margin-top: 18px;
   display: grid;
   gap: 14px;
 }
 
-.snippet-info {
+.component-info {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
   gap: 18px;
 }
 
-.snippet-info > div {
+.component-info > div {
   padding: 22px;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -306,7 +306,7 @@ footer {
   box-shadow: 0 10px 24px rgba(35, 28, 22, 0.05);
 }
 
-.snippet-info h3 {
+.component-info h3 {
   margin: 0 0 8px;
   color: var(--accent);
   font-size: 13px;
@@ -314,7 +314,7 @@ footer {
   letter-spacing: 0.1em;
 }
 
-.snippet-info p {
+.component-info p {
   margin: 0;
   color: var(--muted);
 }
@@ -340,11 +340,11 @@ footer {
   font-weight: 700;
 }
 
-.snippet-details {
+.component-details {
   background: transparent;
 }
 
-.snippet-details summary {
+.component-details summary {
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -353,11 +353,11 @@ footer {
   font-weight: 800;
 }
 
-.snippet-details summary:hover {
+.component-details summary:hover {
   color: var(--accent);
 }
 
-.snippet-code-panel {
+.component-code-panel {
   margin-top: 0;
   background: #17130f;
   color: #f8f3ea;
@@ -366,7 +366,7 @@ footer {
   box-shadow: var(--shadow);
 }
 
-.snippet-code-header {
+.component-code-header {
   display: flex;
   justify-content: space-between;
   gap: 16px;
@@ -375,7 +375,7 @@ footer {
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-.snippet-code-header h3 {
+.component-code-header h3 {
   margin: 0;
   font-size: 15px;
 }
@@ -394,13 +394,13 @@ footer {
   opacity: 0.9;
 }
 
-.snippet-code-panel pre {
+.component-code-panel pre {
   margin: 0;
   padding: 22px;
   overflow-x: auto;
 }
 
-.snippet-code-panel code {
+.component-code-panel code {
   font-family: Consolas, Monaco, "Courier New", monospace;
   font-size: 14px;
   line-height: 1.6;
@@ -438,7 +438,7 @@ footer {
   .overview-grid,
   .demo-grid,
   .split-block,
-  .snippet-info {
+  .component-info {
     grid-template-columns: 1fr;
   }
 
@@ -451,7 +451,7 @@ footer {
     min-height: 340px;
   }
 
-  .snippet-code-header {
+  .component-code-header {
     align-items: flex-start;
     flex-direction: column;
   }
