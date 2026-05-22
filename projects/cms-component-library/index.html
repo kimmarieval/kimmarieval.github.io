@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CMS Component Library | Kim Valish</title>
+    <title>CMS Snippet & Component Library | Kim Valish</title>
     <link rel="stylesheet" href="../../styles.css" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -21,11 +21,11 @@
 
     <main>
       <section class="library-hero">
-        <p class="eyebrow">CMS Component Library Demo</p>
+        <p class="eyebrow">CMS Snippet & Component Library Demo</p>
         <h2>Reusable marketing sections for faster campaign page builds.</h2>
         <p>
-          A front-end component library demo showing modular page sections that can be reused across
-          CMS-driven marketing pages, campaign pages, promotional content, and lead-generation layouts.
+          A front-end documentation demo showing modular CMS-style snippets/components that can be reused
+          across marketing pages, campaign pages, promotional content, and lead-generation layouts.
         </p>
 
         <div class="button-row">
@@ -36,7 +36,7 @@
 
       <section class="component-overview" id="components">
         <p class="eyebrow">Component Set</p>
-        <h2>Common sections for marketing page production</h2>
+        <h2>Reusable sections for marketing page production</h2>
 
         <div class="overview-grid">
           <article>
@@ -59,12 +59,13 @@
 
           <article>
             <span>04</span>
-            <h3>CTA Banner</h3>
-            <p>Focused conversion section for campaign actions and next steps.</p>
+            <h3>CTA / Promo</h3>
+            <p>Focused conversion sections for campaign actions and next steps.</p>
           </article>
         </div>
       </section>
 
+      <!-- Component 01 -->
       <section class="component-demo">
         <div class="component-label">
           <p class="eyebrow">Component 01</p>
@@ -86,24 +87,52 @@
           </div>
         </div>
 
-        <div class="snippet-code-panel">
-            <div class="snippet-code-header">
-              <h3>Hero snippet</h3>
-              <button class="copy-btn" type="button" data-copy-target="hero-snippet">Copy snippet</button>
+        <div class="snippet-doc">
+          <div class="snippet-info">
+            <div>
+              <h3>Snippet purpose</h3>
+              <p>
+                Use this hero block for campaign intros, promotional landing pages, product launches,
+                or lead-generation pages that need a clear headline and primary CTA.
+              </p>
             </div>
-          
-            <pre><code id="hero-snippet">&lt;section class="snippet-hero"&gt;
-            &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
-            &lt;h1&gt;{{ headline }}&lt;/h1&gt;
-            &lt;p&gt;{{ supporting_copy }}&lt;/p&gt;
-          
-            &lt;a class="btn" href="{{ cta_url }}"&gt;
-              {{ cta_text }}
-            &lt;/a&gt;
-          &lt;/section&gt;</code></pre>
+
+            <div>
+              <h3>Editable fields</h3>
+              <ul class="field-list">
+                <li><code>eyebrow</code></li>
+                <li><code>headline</code></li>
+                <li><code>supporting_copy</code></li>
+                <li><code>cta_text</code></li>
+                <li><code>cta_url</code></li>
+              </ul>
+            </div>
           </div>
+
+          <details class="snippet-details" open>
+            <summary>View hero snippet</summary>
+
+            <div class="snippet-code-panel">
+              <div class="snippet-code-header">
+                <h3>Hero snippet</h3>
+                <button class="copy-btn" type="button" data-copy-target="hero-snippet">Copy snippet</button>
+              </div>
+
+              <pre><code id="hero-snippet">&lt;section class="snippet-hero"&gt;
+  &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
+  &lt;h1&gt;{{ headline }}&lt;/h1&gt;
+  &lt;p&gt;{{ supporting_copy }}&lt;/p&gt;
+
+  &lt;a class="btn" href="{{ cta_url }}"&gt;
+    {{ cta_text }}
+  &lt;/a&gt;
+&lt;/section&gt;</code></pre>
+            </div>
+          </details>
+        </div>
       </section>
 
+      <!-- Component 02 -->
       <section class="component-demo">
         <div class="component-label">
           <p class="eyebrow">Component 02</p>
@@ -126,30 +155,60 @@
           </div>
         </div>
 
-        <div class="snippet-code-panel">
-            <div class="snippet-code-header">
-              <h3>Split content snippet</h3>
-              <button class="copy-btn" type="button" data-copy-target="split-snippet">Copy snippet</button>
+        <div class="snippet-doc">
+          <div class="snippet-info">
+            <div>
+              <h3>Snippet purpose</h3>
+              <p>
+                Use this split content block to pair an image or visual area with supporting copy,
+                offer details, product education, or campaign storytelling.
+              </p>
             </div>
-          
-            <pre><code id="split-snippet">&lt;section class="snippet-split"&gt;
-            &lt;div class="snippet-media"&gt;
-              &lt;img src="{{ image_url }}" alt="{{ image_alt }}"&gt;
-            &lt;/div&gt;
-          
-            &lt;div class="snippet-content"&gt;
-              &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
-              &lt;h2&gt;{{ heading }}&lt;/h2&gt;
-              &lt;p&gt;{{ body_copy }}&lt;/p&gt;
-          
-              &lt;a class="text-link" href="{{ link_url }}"&gt;
-                {{ link_text }}
-              &lt;/a&gt;
-            &lt;/div&gt;
-          &lt;/section&gt;</code></pre>
+
+            <div>
+              <h3>Editable fields</h3>
+              <ul class="field-list">
+                <li><code>image_url</code></li>
+                <li><code>image_alt</code></li>
+                <li><code>eyebrow</code></li>
+                <li><code>heading</code></li>
+                <li><code>body_copy</code></li>
+                <li><code>link_text</code></li>
+                <li><code>link_url</code></li>
+              </ul>
+            </div>
           </div>
+
+          <details class="snippet-details" open>
+            <summary>View split content snippet</summary>
+
+            <div class="snippet-code-panel">
+              <div class="snippet-code-header">
+                <h3>Split content snippet</h3>
+                <button class="copy-btn" type="button" data-copy-target="split-snippet">Copy snippet</button>
+              </div>
+
+              <pre><code id="split-snippet">&lt;section class="snippet-split"&gt;
+  &lt;div class="snippet-media"&gt;
+    &lt;img src="{{ image_url }}" alt="{{ image_alt }}"&gt;
+  &lt;/div&gt;
+
+  &lt;div class="snippet-content"&gt;
+    &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
+    &lt;h2&gt;{{ heading }}&lt;/h2&gt;
+    &lt;p&gt;{{ body_copy }}&lt;/p&gt;
+
+    &lt;a class="text-link" href="{{ link_url }}"&gt;
+      {{ link_text }}
+    &lt;/a&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+            </div>
+          </details>
+        </div>
       </section>
 
+      <!-- Component 03 -->
       <section class="component-demo">
         <div class="component-label">
           <p class="eyebrow">Component 03</p>
@@ -172,8 +231,54 @@
             <p>Simple front-end patterns make it easier to update, extend, and reuse sections.</p>
           </article>
         </div>
+
+        <div class="snippet-doc">
+          <div class="snippet-info">
+            <div>
+              <h3>Snippet purpose</h3>
+              <p>
+                Use this feature grid to present benefits, services, product highlights, reasons to buy,
+                or campaign value propositions in a scannable card layout.
+              </p>
+            </div>
+
+            <div>
+              <h3>Editable fields</h3>
+              <ul class="field-list">
+                <li><code>section_heading</code></li>
+                <li><code>card_title</code></li>
+                <li><code>card_copy</code></li>
+                <li><code>card_icon</code></li>
+              </ul>
+            </div>
+          </div>
+
+          <details class="snippet-details">
+            <summary>View feature grid snippet</summary>
+
+            <div class="snippet-code-panel">
+              <div class="snippet-code-header">
+                <h3>Feature grid snippet</h3>
+                <button class="copy-btn" type="button" data-copy-target="feature-snippet">Copy snippet</button>
+              </div>
+
+              <pre><code id="feature-snippet">&lt;section class="snippet-feature-grid"&gt;
+  &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
+  &lt;h2&gt;{{ section_heading }}&lt;/h2&gt;
+
+  &lt;div class="feature-grid"&gt;
+    &lt;article&gt;
+      &lt;h3&gt;{{ card_title }}&lt;/h3&gt;
+      &lt;p&gt;{{ card_copy }}&lt;/p&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+            </div>
+          </details>
+        </div>
       </section>
 
+      <!-- Component 04 -->
       <section class="component-demo">
         <div class="component-label">
           <p class="eyebrow">Component 04</p>
@@ -184,8 +289,51 @@
           <p><strong>New campaign:</strong> Reusable sections can help teams launch pages faster.</p>
           <a href="#">View details</a>
         </div>
+
+        <div class="snippet-doc">
+          <div class="snippet-info">
+            <div>
+              <h3>Snippet purpose</h3>
+              <p>
+                Use this promo bar for campaign announcements, limited-time offers, product launches,
+                or important updates that need to sit above or between page sections.
+              </p>
+            </div>
+
+            <div>
+              <h3>Editable fields</h3>
+              <ul class="field-list">
+                <li><code>promo_label</code></li>
+                <li><code>promo_copy</code></li>
+                <li><code>link_text</code></li>
+                <li><code>link_url</code></li>
+              </ul>
+            </div>
+          </div>
+
+          <details class="snippet-details">
+            <summary>View promo bar snippet</summary>
+
+            <div class="snippet-code-panel">
+              <div class="snippet-code-header">
+                <h3>Promo bar snippet</h3>
+                <button class="copy-btn" type="button" data-copy-target="promo-snippet">Copy snippet</button>
+              </div>
+
+              <pre><code id="promo-snippet">&lt;section class="snippet-promo-bar"&gt;
+  &lt;p&gt;
+    &lt;strong&gt;{{ promo_label }}:&lt;/strong&gt;
+    {{ promo_copy }}
+  &lt;/p&gt;
+
+  &lt;a href="{{ link_url }}"&gt;{{ link_text }}&lt;/a&gt;
+&lt;/section&gt;</code></pre>
+            </div>
+          </details>
+        </div>
       </section>
 
+      <!-- Component 05 -->
       <section class="component-demo">
         <div class="component-label">
           <p class="eyebrow">Component 05</p>
@@ -199,8 +347,49 @@
           </p>
           <span>Marketing production workflow example</span>
         </div>
+
+        <div class="snippet-doc">
+          <div class="snippet-info">
+            <div>
+              <h3>Snippet purpose</h3>
+              <p>
+                Use this proof block for testimonials, credibility statements, editorial quotes,
+                customer feedback, or marketing proof points.
+              </p>
+            </div>
+
+            <div>
+              <h3>Editable fields</h3>
+              <ul class="field-list">
+                <li><code>quote</code></li>
+                <li><code>source</code></li>
+                <li><code>source_detail</code></li>
+              </ul>
+            </div>
+          </div>
+
+          <details class="snippet-details">
+            <summary>View proof block snippet</summary>
+
+            <div class="snippet-code-panel">
+              <div class="snippet-code-header">
+                <h3>Proof block snippet</h3>
+                <button class="copy-btn" type="button" data-copy-target="proof-snippet">Copy snippet</button>
+              </div>
+
+              <pre><code id="proof-snippet">&lt;section class="snippet-proof"&gt;
+  &lt;blockquote&gt;
+    “{{ quote }}”
+  &lt;/blockquote&gt;
+
+  &lt;p&gt;{{ source }}&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+            </div>
+          </details>
+        </div>
       </section>
 
+      <!-- Component 06 -->
       <section class="component-demo">
         <div class="component-label">
           <p class="eyebrow">Component 06</p>
@@ -232,8 +421,49 @@
             </p>
           </details>
         </div>
+
+        <div class="snippet-doc">
+          <div class="snippet-info">
+            <div>
+              <h3>Snippet purpose</h3>
+              <p>
+                Use this FAQ pattern to answer common questions while keeping longer pages easier to scan.
+                It works well for landing pages, product pages, and educational content.
+              </p>
+            </div>
+
+            <div>
+              <h3>Editable fields</h3>
+              <ul class="field-list">
+                <li><code>question</code></li>
+                <li><code>answer</code></li>
+              </ul>
+            </div>
+          </div>
+
+          <details class="snippet-details">
+            <summary>View FAQ snippet</summary>
+
+            <div class="snippet-code-panel">
+              <div class="snippet-code-header">
+                <h3>FAQ snippet</h3>
+                <button class="copy-btn" type="button" data-copy-target="faq-snippet">Copy snippet</button>
+              </div>
+
+              <pre><code id="faq-snippet">&lt;section class="snippet-faq"&gt;
+  &lt;h2&gt;{{ section_heading }}&lt;/h2&gt;
+
+  &lt;details&gt;
+    &lt;summary&gt;{{ question }}&lt;/summary&gt;
+    &lt;p&gt;{{ answer }}&lt;/p&gt;
+  &lt;/details&gt;
+&lt;/section&gt;</code></pre>
+            </div>
+          </details>
+        </div>
       </section>
 
+      <!-- Component 07 -->
       <section class="component-demo">
         <div class="component-label">
           <p class="eyebrow">Component 07</p>
@@ -247,61 +477,41 @@
             It keeps required information visually contained without overwhelming the main page content.
           </p>
         </div>
-      </section>
-      
-      <section class="component-demo">
-        <div class="component-label">
-          <p class="eyebrow">Code Examples</p>
-          <h2>Snippet-style component structure</h2>
-          <p>
-            These examples show how reusable marketing sections could be structured as CMS snippets,
-            template partials, or component patterns with editable content fields.
-          </p>
-        </div>
-      
-        <div class="code-grid">
-          <article class="code-card">
-            <h3>Hero Snippet</h3>
-            <pre><code>&lt;section class="snippet-hero"&gt;
-        &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
-        &lt;h1&gt;{{ headline }}&lt;/h1&gt;
-        &lt;p&gt;{{ supporting_copy }}&lt;/p&gt;
-      
-        &lt;a class="btn" href="{{ cta_url }}"&gt;
-          {{ cta_text }}
-        &lt;/a&gt;
-      &lt;/section&gt;</code></pre>
-          </article>
-      
-          <article class="code-card">
-            <h3>Split Content Snippet</h3>
-            <pre><code>&lt;section class="snippet-split"&gt;
-        &lt;div class="snippet-media"&gt;
-          &lt;img src="{{ image_url }}" alt="{{ image_alt }}"&gt;
-        &lt;/div&gt;
-      
-        &lt;div class="snippet-content"&gt;
-          &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
-          &lt;h2&gt;{{ heading }}&lt;/h2&gt;
-          &lt;p&gt;{{ body_copy }}&lt;/p&gt;
-        &lt;/div&gt;
-      &lt;/section&gt;</code></pre>
-          </article>
-      
-          <article class="code-card">
-            <h3>CTA Banner Snippet</h3>
-            <pre><code>&lt;section class="snippet-cta"&gt;
-        &lt;div&gt;
-          &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
-          &lt;h2&gt;{{ heading }}&lt;/h2&gt;
-          &lt;p&gt;{{ body_copy }}&lt;/p&gt;
-        &lt;/div&gt;
-      
-        &lt;a class="btn" href="{{ cta_url }}"&gt;
-          {{ cta_text }}
-        &lt;/a&gt;
-      &lt;/section&gt;</code></pre>
-          </article>
+
+        <div class="snippet-doc">
+          <div class="snippet-info">
+            <div>
+              <h3>Snippet purpose</h3>
+              <p>
+                Use this block for disclaimers, legal notes, important information, terms,
+                or support copy that needs to remain visible but visually contained.
+              </p>
+            </div>
+
+            <div>
+              <h3>Editable fields</h3>
+              <ul class="field-list">
+                <li><code>heading</code></li>
+                <li><code>disclaimer_copy</code></li>
+              </ul>
+            </div>
+          </div>
+
+          <details class="snippet-details">
+            <summary>View disclaimer snippet</summary>
+
+            <div class="snippet-code-panel">
+              <div class="snippet-code-header">
+                <h3>Disclaimer snippet</h3>
+                <button class="copy-btn" type="button" data-copy-target="disclaimer-snippet">Copy snippet</button>
+              </div>
+
+              <pre><code id="disclaimer-snippet">&lt;section class="snippet-disclaimer"&gt;
+  &lt;h3&gt;{{ heading }}&lt;/h3&gt;
+  &lt;p&gt;{{ disclaimer_copy }}&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+            </div>
+          </details>
         </div>
       </section>
 
@@ -310,9 +520,15 @@
         <h2>See the strategy behind the component library.</h2>
         <p>
           This demo supports a case study focused on reusable front-end systems, CMS-friendly sections,
-          and scalable marketing page production.
+          scalable snippet documentation, and marketing page production workflows.
         </p>
-        <a class="btn" href="../../case-cms-component-library.html">View Case Study</a>
+
+        <div class="button-row">
+          <a class="btn" href="../../case-cms-component-library.html">View Case Study</a>
+          <a class="btn btn-secondary" href="https://github.com/kimmarieval/kimmarieval.github.io/tree/main/projects/cms-component-library" target="_blank">
+            View code on GitHub
+          </a>
+        </div>
       </section>
     </main>
 
@@ -321,26 +537,26 @@
     </footer>
 
     <script>
-        const copyButtons = document.querySelectorAll("[data-copy-target]");
-      
-        copyButtons.forEach((button) => {
-          button.addEventListener("click", async () => {
-            const targetId = button.getAttribute("data-copy-target");
-            const codeBlock = document.getElementById(targetId);
-      
-            if (!codeBlock) return;
-      
-            try {
-              await navigator.clipboard.writeText(codeBlock.innerText);
-              button.innerText = "Copied!";
-              setTimeout(() => {
-                button.innerText = "Copy snippet";
-              }, 1600);
-            } catch (error) {
-              button.innerText = "Copy failed";
-            }
-          });
+      const copyButtons = document.querySelectorAll("[data-copy-target]");
+
+      copyButtons.forEach((button) => {
+        button.addEventListener("click", async () => {
+          const targetId = button.getAttribute("data-copy-target");
+          const codeBlock = document.getElementById(targetId);
+
+          if (!codeBlock) return;
+
+          try {
+            await navigator.clipboard.writeText(codeBlock.innerText);
+            button.innerText = "Copied!";
+            setTimeout(() => {
+              button.innerText = "Copy snippet";
+            }, 1600);
+          } catch (error) {
+            button.innerText = "Copy failed";
+          }
         });
-      </script>
+      });
+    </script>
   </body>
 </html>
