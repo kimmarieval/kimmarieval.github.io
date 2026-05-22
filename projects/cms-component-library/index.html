@@ -85,6 +85,23 @@
             </div>
           </div>
         </div>
+
+        <div class="snippet-code-panel">
+            <div class="snippet-code-header">
+              <h3>Hero snippet</h3>
+              <button class="copy-btn" type="button" data-copy-target="hero-snippet">Copy snippet</button>
+            </div>
+          
+            <pre><code id="hero-snippet">&lt;section class="snippet-hero"&gt;
+            &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
+            &lt;h1&gt;{{ headline }}&lt;/h1&gt;
+            &lt;p&gt;{{ supporting_copy }}&lt;/p&gt;
+          
+            &lt;a class="btn" href="{{ cta_url }}"&gt;
+              {{ cta_text }}
+            &lt;/a&gt;
+          &lt;/section&gt;</code></pre>
+          </div>
       </section>
 
       <section class="component-demo">
@@ -108,6 +125,29 @@
             <a class="text-link" href="#">Learn more →</a>
           </div>
         </div>
+
+        <div class="snippet-code-panel">
+            <div class="snippet-code-header">
+              <h3>Split content snippet</h3>
+              <button class="copy-btn" type="button" data-copy-target="split-snippet">Copy snippet</button>
+            </div>
+          
+            <pre><code id="split-snippet">&lt;section class="snippet-split"&gt;
+            &lt;div class="snippet-media"&gt;
+              &lt;img src="{{ image_url }}" alt="{{ image_alt }}"&gt;
+            &lt;/div&gt;
+          
+            &lt;div class="snippet-content"&gt;
+              &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
+              &lt;h2&gt;{{ heading }}&lt;/h2&gt;
+              &lt;p&gt;{{ body_copy }}&lt;/p&gt;
+          
+              &lt;a class="text-link" href="{{ link_url }}"&gt;
+                {{ link_text }}
+              &lt;/a&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;</code></pre>
+          </div>
       </section>
 
       <section class="component-demo">
@@ -279,5 +319,28 @@
     <footer>
       <p>© 2026 Kim Valish</p>
     </footer>
+
+    <script>
+        const copyButtons = document.querySelectorAll("[data-copy-target]");
+      
+        copyButtons.forEach((button) => {
+          button.addEventListener("click", async () => {
+            const targetId = button.getAttribute("data-copy-target");
+            const codeBlock = document.getElementById(targetId);
+      
+            if (!codeBlock) return;
+      
+            try {
+              await navigator.clipboard.writeText(codeBlock.innerText);
+              button.innerText = "Copied!";
+              setTimeout(() => {
+                button.innerText = "Copy snippet";
+              }, 1600);
+            } catch (error) {
+              button.innerText = "Copy failed";
+            }
+          });
+        });
+      </script>
   </body>
 </html>
