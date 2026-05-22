@@ -348,13 +348,29 @@ footer {
   cursor: pointer;
   display: inline-flex;
   align-items: center;
+  gap: 8px;
   margin-bottom: 12px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
   color: var(--accent-dark);
   font-weight: 800;
+  box-shadow: 0 8px 18px rgba(35, 28, 22, 0.05);
+}
+
+.component-details summary::after {
+  content: "+";
+  font-weight: 900;
+}
+
+.component-details[open] summary::after {
+  content: "−";
 }
 
 .component-details summary:hover {
   color: var(--accent);
+  border-color: var(--accent);
 }
 
 .component-code-panel {
