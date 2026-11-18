@@ -1,124 +1,107 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CMS Component Library | Kim Valish</title>
-    <link rel="stylesheet" href="../../styles.css" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-
-  <body>
-    <header class="top">
-      <h1><a href="../../index.html">Kim Valish</a></h1>
-
-      <nav>
-        <a href="../../projects.html">Projects</a>
-        <a href="../../resume/Kim_Valish_Frontend_Developer.pdf" target="_blank">Resume</a>
-        <a href="../../contact.html">Contact</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="library-hero">
-        <p class="eyebrow">CMS Component Library Demo</p>
-        <h2>Reusable marketing components for faster campaign page builds.</h2>
-        <p>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>CMS Component Library | Kim Valish</title>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="True" src="script.js"></script></head>
+<body>
+<header class="docs-header"><a class="skip-link" href="#main-content">Skip to content</a>
+<div class="brand"><a href="../../index.html">Kim Valish / Component Library</a></div>
+<nav>
+<a href="../../projects.html">Projects</a>
+<a href="../../resume/Kim_Valish_Frontend_Developer.pdf" target="_blank">Resume</a>
+<a href="../../contact.html">Contact</a>
+</nav>
+</header>
+<div class="docs-layout"><aside class="docs-sidebar"><a class="sidebar-brand" href="#overview"><span aria-hidden="true" class="sidebar-mark">&lt;/&gt;</span><span>CMS Design System<small>Component documentation</small></span></a><nav aria-label="Documentation"><p class="nav-label">Getting started</p><a href="#overview">Overview</a><a href="#design-tokens">Design tokens</a><a href="#components">Component index</a><p class="nav-label">Components</p><a href="#hero">Hero Block</a><a href="#split-content">Split Content Block</a><a href="#feature-grid">Feature Grid</a><a href="#promo-bar">Promo Bar</a><a href="#proof-block">Testimonial / Proof Block</a><a href="#faq">FAQ Accordion Pattern</a><a href="#disclaimer">Disclaimer Block</a></nav><a class="portfolio-back" href="../../index.html">← Back to Portfolio</a></aside><main class="docs-main" id="main-content">
+<section class="library-hero" id="overview">
+<p class="eyebrow">Developer documentation</p>
+<h1>CMS Component Library<span class="version-badge">v1.0.0</span></h1><p class="hero-subtitle">Reusable marketing components for faster campaign page builds.</p>
+<p>
           A front-end documentation demo showing modular components that can be reused across
           CMS-driven marketing pages, campaign pages, promotional content, and lead-generation layouts.
         </p>
-
-        <div class="button-row">
-          <a class="btn" href="../../case-cms-component-library.html">View Case Study</a>
-          <a class="btn btn-secondary" href="#components">View Components</a>
-        </div>
-      </section>
-
-      <section class="component-overview" id="components">
-        <p class="eyebrow">Component Set</p>
-        <h2>Reusable sections for marketing page production</h2>
-
-        <div class="overview-grid">
-          <article>
-            <span>01</span>
-            <h3>Hero Block</h3>
-            <p>Flexible intro section for campaign messaging and primary CTA placement.</p>
-          </article>
-
-          <article>
-            <span>02</span>
-            <h3>Split Content</h3>
-            <p>Reusable image/text layout for storytelling, offer details, or product education.</p>
-          </article>
-
-          <article>
-            <span>03</span>
-            <h3>Feature Grid</h3>
-            <p>Card-based section for benefits, product highlights, services, or value props.</p>
-          </article>
-
-          <article>
-            <span>04</span>
-            <h3>CTA / Promo</h3>
-            <p>Focused conversion sections for campaign actions and next steps.</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- Component 01 -->
-      <section class="component-demo">
-        <div class="component-label">
-          <p class="eyebrow">Component 01</p>
-          <h2>Hero Block</h2>
-        </div>
-
-        <div class="demo-hero">
-          <div>
-            <p class="mini-eyebrow">Limited Campaign</p>
-            <h3>Launch faster with reusable marketing page sections.</h3>
-            <p>
+<div class="button-row">
+<a class="btn" href="../../case-cms-component-library.html">View Case Study</a>
+<a class="btn btn-secondary" href="#components">View Components</a>
+</div>
+</section><section class="tokens" id="design-tokens"><p class="eyebrow">Foundations</p><h2>Design tokens</h2><p>Shared values for consistent, adaptable interfaces.</p><div class="token-grid"><article><div class="swatch" style="--swatch: #4F46E5"></div><strong>Primary</strong><button aria-label="Copy color #4F46E5" class="token-copy" data-copy-color="#4F46E5" type="button"><code>#4F46E5</code><span aria-hidden="true" class="token-copy-icon">⧉</span></button></article><article><div class="swatch" style="--swatch: #3730A3"></div><strong>Dark indigo</strong><button aria-label="Copy color #3730A3" class="token-copy" data-copy-color="#3730A3" type="button"><code>#3730A3</code><span aria-hidden="true" class="token-copy-icon">⧉</span></button></article><article><div class="swatch" style="--swatch: #111827"></div><strong>Text</strong><button aria-label="Copy color #111827" class="token-copy" data-copy-color="#111827" type="button"><code>#111827</code><span aria-hidden="true" class="token-copy-icon">⧉</span></button></article><article><div class="swatch" style="--swatch: #64748B"></div><strong>Muted</strong><button aria-label="Copy color #64748B" class="token-copy" data-copy-color="#64748B" type="button"><code>#64748B</code><span aria-hidden="true" class="token-copy-icon">⧉</span></button></article><article><div class="swatch" style="--swatch: #FFFFFF"></div><strong>Surface</strong><button aria-label="Copy color #FFFFFF" class="token-copy" data-copy-color="#FFFFFF" type="button"><code>#FFFFFF</code><span aria-hidden="true" class="token-copy-icon">⧉</span></button></article><article><div class="swatch" style="--swatch: #E2E8F0"></div><strong>Border</strong><button aria-label="Copy color #E2E8F0" class="token-copy" data-copy-color="#E2E8F0" type="button"><code>#E2E8F0</code><span aria-hidden="true" class="token-copy-icon">⧉</span></button></article></div><div class="foundation-grid"><article><h3>Typography</h3><strong class="type-sample">Aa</strong><p>System sans-serif · 14–48px</p></article><article><h3>Spacing</h3><div class="spacing-demo"><span><i style="width:4px"></i>4</span><span><i style="width:8px"></i>8</span><span><i style="width:16px"></i>16</span><span><i style="width:24px"></i>24</span><span><i style="width:32px"></i>32</span></div></article><article><h3>Radius</h3><div class="radius-demo"><i></i><i></i><i></i></div><p>8px · 12px · 16px</p></article></div></section>
+<section class="component-overview" id="components">
+<p class="eyebrow">Component Set</p>
+<h2>Reusable sections for marketing page production</h2>
+<div class="overview-grid">
+<article>
+<span>01</span>
+<h3><a href="#hero">Hero Block</a></h3>
+<p>Flexible intro section for campaign messaging and primary CTA placement.</p>
+</article>
+<article>
+<span>02</span>
+<h3><a href="#split-content">Split Content Block</a></h3>
+<p>Reusable image/text layout for storytelling, offer details, or product education.</p>
+</article>
+<article>
+<span>03</span>
+<h3><a href="#feature-grid">Feature Grid</a></h3>
+<p>Card-based section for benefits, product highlights, services, or value props.</p>
+</article>
+<article>
+<span>04</span>
+<h3><a href="#promo-bar">Promo Bar</a></h3>
+<p>Focused conversion sections for campaign actions and next steps.</p>
+</article>
+<article><span>05</span><h3><a href="#proof-block">Testimonial / Proof Block</a></h3><p>Credibility and testimonial content.</p></article><article><span>06</span><h3><a href="#faq">FAQ Accordion Pattern</a></h3><p>Expandable questions and answers.</p></article><article><span>07</span><h3><a href="#disclaimer">Disclaimer Block</a></h3><p>Supporting terms and important information.</p></article></div>
+</section>
+<!-- Component 01 -->
+<section class="component-demo" id="hero">
+<div class="component-label">
+<p class="eyebrow">Component 01</p>
+<h2>Hero Block</h2>
+</div>
+<div class="preview-panel"><div class="preview-heading"><span>Live preview</span><span class="preview-status">Component demo</span></div><div class="demo-hero">
+<div>
+<p class="mini-eyebrow">Limited Campaign</p>
+<h3>Launch faster with reusable marketing page sections.</h3>
+<p>
               Build campaign-ready pages with consistent spacing, clear hierarchy, and flexible content blocks.
             </p>
-
-            <div class="button-row">
-              <a class="btn" href="#">Primary CTA</a>
-              <a class="btn btn-secondary" href="#">Secondary Link</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="component-doc">
-          <div class="component-info">
-            <div>
-              <h3>Component purpose</h3>
-              <p>
+<div class="button-row">
+<a class="btn" data-demo-link="" href="#hero">Primary CTA</a>
+<a class="btn btn-secondary" data-demo-link="" href="#hero">Secondary Link</a>
+</div>
+</div>
+</div></div>
+<div class="component-doc">
+<div class="component-info">
+<div>
+<h3>Component purpose</h3>
+<p>
                 Use this hero block for campaign intros, promotional landing pages, product launches,
                 or lead-generation pages that need a clear headline and primary CTA.
               </p>
-            </div>
-
-            <div>
-              <h3>Editable fields</h3>
-              <ul class="field-list">
-                <li><code>eyebrow</code></li>
-                <li><code>headline</code></li>
-                <li><code>supporting_copy</code></li>
-                <li><code>cta_text</code></li>
-                <li><code>cta_url</code></li>
-              </ul>
-            </div>
-          </div>
-
-          <details class="component-details" open>
-            <summary>Show hero component code</summary>
-
-            <div class="component-code-panel">
-              <div class="component-code-header">
-                <h3>Hero component code</h3>
-                <button class="copy-btn" type="button" data-copy-target="hero-component">Copy code</button>
-              </div>
-
-              <pre><code id="hero-component">&lt;section class="component-hero"&gt;
+</div>
+<div>
+<h3>Editable fields</h3>
+<ul class="field-list">
+<li><code>eyebrow</code></li>
+<li><code>headline</code></li>
+<li><code>supporting_copy</code></li>
+<li><code>cta_text</code></li>
+<li><code>cta_url</code></li>
+</ul>
+</div>
+</div>
+<details class="component-details" open="">
+<summary>View code example</summary>
+<div class="component-code-panel">
+<div class="component-code-header">
+<h3>Hero component code</h3>
+<button class="copy-btn" data-copy-target="hero-component" type="button">Copy code</button>
+</div>
+<pre><code id="hero-component">&lt;section class="component-hero"&gt;
   &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
   &lt;h1&gt;{{ headline }}&lt;/h1&gt;
   &lt;p&gt;{{ supporting_copy }}&lt;/p&gt;
@@ -127,68 +110,60 @@
     {{ cta_text }}
   &lt;/a&gt;
 &lt;/section&gt;</code></pre>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- Component 02 -->
-      <section class="component-demo">
-        <div class="component-label">
-          <p class="eyebrow">Component 02</p>
-          <h2>Split Content Block</h2>
-        </div>
-
-        <div class="split-block">
-          <div class="visual-panel">
-            <span>CMS-ready visual area</span>
-          </div>
-
-          <div class="split-content">
-            <p class="mini-eyebrow">Flexible Layout</p>
-            <h3>Use this section for storytelling, education, or offer details.</h3>
-            <p>
+</div>
+</details>
+</div>
+</section>
+<!-- Component 02 -->
+<section class="component-demo" id="split-content">
+<div class="component-label">
+<p class="eyebrow">Component 02</p>
+<h2>Split Content Block</h2>
+</div>
+<div class="preview-panel"><div class="preview-heading"><span>Live preview</span><span class="preview-status">Component demo</span></div><div class="split-block">
+<div class="visual-panel">
+<span>CMS-ready visual area</span>
+</div>
+<div class="split-content">
+<p class="mini-eyebrow">Flexible Layout</p>
+<h3>Use this section for storytelling, education, or offer details.</h3>
+<p>
               Split content blocks help marketing teams pair visuals with explanatory copy, supporting content
               like product benefits, service details, campaign proof points, or editorial promotions.
             </p>
-            <a class="text-link" href="#">Learn more →</a>
-          </div>
-        </div>
-
-        <div class="component-doc">
-          <div class="component-info">
-            <div>
-              <h3>Component purpose</h3>
-              <p>
+<a class="text-link" data-demo-link="" href="#split-content">Learn more →</a>
+</div>
+</div></div>
+<div class="component-doc">
+<div class="component-info">
+<div>
+<h3>Component purpose</h3>
+<p>
                 Use this split content block to pair an image or visual area with supporting copy,
                 offer details, product education, or campaign storytelling.
               </p>
-            </div>
-
-            <div>
-              <h3>Editable fields</h3>
-              <ul class="field-list">
-                <li><code>image_url</code></li>
-                <li><code>image_alt</code></li>
-                <li><code>eyebrow</code></li>
-                <li><code>heading</code></li>
-                <li><code>body_copy</code></li>
-                <li><code>link_text</code></li>
-                <li><code>link_url</code></li>
-              </ul>
-            </div>
-          </div>
-
-          <details class="component-details" open>
-            <summary>View split content component code</summary>
-
-            <div class="component-code-panel">
-              <div class="component-code-header">
-                <h3>Split content component code</h3>
-                <button class="copy-btn" type="button" data-copy-target="split-component">Copy code</button>
-              </div>
-
-              <pre><code id="split-component">&lt;section class="component-split"&gt;
+</div>
+<div>
+<h3>Editable fields</h3>
+<ul class="field-list">
+<li><code>image_url</code></li>
+<li><code>image_alt</code></li>
+<li><code>eyebrow</code></li>
+<li><code>heading</code></li>
+<li><code>body_copy</code></li>
+<li><code>link_text</code></li>
+<li><code>link_url</code></li>
+</ul>
+</div>
+</div>
+<details class="component-details" open="">
+<summary>View code example</summary>
+<div class="component-code-panel">
+<div class="component-code-header">
+<h3>Split content component code</h3>
+<button class="copy-btn" data-copy-target="split-component" type="button">Copy code</button>
+</div>
+<pre><code id="split-component">&lt;section class="component-split"&gt;
   &lt;div class="component-media"&gt;
     &lt;img src="{{ image_url }}" alt="{{ image_alt }}"&gt;
   &lt;/div&gt;
@@ -203,66 +178,57 @@
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/section&gt;</code></pre>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- Component 03 -->
-      <section class="component-demo">
-        <div class="component-label">
-          <p class="eyebrow">Component 03</p>
-          <h2>Feature Grid</h2>
-        </div>
-
-        <div class="demo-grid">
-          <article>
-            <h3>Consistent Layout</h3>
-            <p>Reusable card spacing and typography keep campaign pages visually aligned.</p>
-          </article>
-
-          <article>
-            <h3>Responsive Structure</h3>
-            <p>Grid sections stack cleanly on smaller screens for mobile-first usability.</p>
-          </article>
-
-          <article>
-            <h3>Easy to Maintain</h3>
-            <p>Simple front-end patterns make it easier to update, extend, and reuse sections.</p>
-          </article>
-        </div>
-
-        <div class="component-doc">
-          <div class="component-info">
-            <div>
-              <h3>Component purpose</h3>
-              <p>
+</div>
+</details>
+</div>
+</section>
+<!-- Component 03 -->
+<section class="component-demo" id="feature-grid">
+<div class="component-label">
+<p class="eyebrow">Component 03</p>
+<h2>Feature Grid</h2>
+</div>
+<div class="preview-panel"><div class="preview-heading"><span>Live preview</span><span class="preview-status">Component demo</span></div><div class="demo-grid">
+<article>
+<h3>Consistent Layout</h3>
+<p>Reusable card spacing and typography keep campaign pages visually aligned.</p>
+</article>
+<article>
+<h3>Responsive Structure</h3>
+<p>Grid sections stack cleanly on smaller screens for mobile-first usability.</p>
+</article>
+<article>
+<h3>Easy to Maintain</h3>
+<p>Simple front-end patterns make it easier to update, extend, and reuse sections.</p>
+</article>
+</div></div>
+<div class="component-doc">
+<div class="component-info">
+<div>
+<h3>Component purpose</h3>
+<p>
                 Use this feature grid to present benefits, services, product highlights, reasons to buy,
                 or campaign value propositions in a scannable card layout.
               </p>
-            </div>
-
-            <div>
-              <h3>Editable fields</h3>
-              <ul class="field-list">
-                <li><code>section_heading</code></li>
-                <li><code>card_title</code></li>
-                <li><code>card_copy</code></li>
-                <li><code>card_icon</code></li>
-              </ul>
-            </div>
-          </div>
-
-          <details class="component-details">
-            <summary>View feature grid component code</summary>
-
-            <div class="component-code-panel">
-              <div class="component-code-header">
-                <h3>Feature grid component code</h3>
-                <button class="copy-btn" type="button" data-copy-target="feature-component">Copy code</button>
-              </div>
-
-              <pre><code id="feature-component">&lt;section class="component-feature-grid"&gt;
+</div>
+<div>
+<h3>Editable fields</h3>
+<ul class="field-list">
+<li><code>section_heading</code></li>
+<li><code>card_title</code></li>
+<li><code>card_copy</code></li>
+<li><code>card_icon</code></li>
+</ul>
+</div>
+</div>
+<details class="component-details">
+<summary>View code example</summary>
+<div class="component-code-panel">
+<div class="component-code-header">
+<h3>Feature grid component code</h3>
+<button class="copy-btn" data-copy-target="feature-component" type="button">Copy code</button>
+</div>
+<pre><code id="feature-component">&lt;section class="component-feature-grid"&gt;
   &lt;p class="eyebrow"&gt;{{ eyebrow }}&lt;/p&gt;
   &lt;h2&gt;{{ section_heading }}&lt;/h2&gt;
 
@@ -273,54 +239,47 @@
     &lt;/article&gt;
   &lt;/div&gt;
 &lt;/section&gt;</code></pre>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- Component 04 -->
-      <section class="component-demo">
-        <div class="component-label">
-          <p class="eyebrow">Component 04</p>
-          <h2>Promo Bar</h2>
-        </div>
-
-        <div class="promo-bar">
-          <p><strong>New campaign:</strong> Reusable sections can help teams launch pages faster.</p>
-          <a href="#">View details</a>
-        </div>
-
-        <div class="component-doc">
-          <div class="component-info">
-            <div>
-              <h3>Component purpose</h3>
-              <p>
+</div>
+</details>
+</div>
+</section>
+<!-- Component 04 -->
+<section class="component-demo" id="promo-bar">
+<div class="component-label">
+<p class="eyebrow">Component 04</p>
+<h2>Promo Bar</h2>
+</div>
+<div class="preview-panel"><div class="preview-heading"><span>Live preview</span><span class="preview-status">Component demo</span></div><div class="promo-bar">
+<p><strong>New campaign:</strong> Reusable sections can help teams launch pages faster.</p>
+<a data-demo-link="" href="#promo-bar">View details</a>
+</div></div>
+<div class="component-doc">
+<div class="component-info">
+<div>
+<h3>Component purpose</h3>
+<p>
                 Use this promo bar for campaign announcements, limited-time offers, product launches,
                 or important updates that need to sit above or between page sections.
               </p>
-            </div>
-
-            <div>
-              <h3>Editable fields</h3>
-              <ul class="field-list">
-                <li><code>promo_label</code></li>
-                <li><code>promo_copy</code></li>
-                <li><code>link_text</code></li>
-                <li><code>link_url</code></li>
-              </ul>
-            </div>
-          </div>
-
-          <details class="component-details">
-            <summary>Show promo bar component code</summary>
-
-            <div class="component-code-panel">
-              <div class="component-code-header">
-                <h3>Promo bar component code</h3>
-                <button class="copy-btn" type="button" data-copy-target="promo-component">Copy code</button>
-              </div>
-
-              <pre><code id="promo-component">&lt;section class="component-promo-bar"&gt;
+</div>
+<div>
+<h3>Editable fields</h3>
+<ul class="field-list">
+<li><code>promo_label</code></li>
+<li><code>promo_copy</code></li>
+<li><code>link_text</code></li>
+<li><code>link_url</code></li>
+</ul>
+</div>
+</div>
+<details class="component-details">
+<summary>View code example</summary>
+<div class="component-code-panel">
+<div class="component-code-header">
+<h3>Promo bar component code</h3>
+<button class="copy-btn" data-copy-target="promo-component" type="button">Copy code</button>
+</div>
+<pre><code id="promo-component">&lt;section class="component-promo-bar"&gt;
   &lt;p&gt;
     &lt;strong&gt;{{ promo_label }}:&lt;/strong&gt;
     {{ promo_copy }}
@@ -328,128 +287,112 @@
 
   &lt;a href="{{ link_url }}"&gt;{{ link_text }}&lt;/a&gt;
 &lt;/section&gt;</code></pre>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- Component 05 -->
-      <section class="component-demo">
-        <div class="component-label">
-          <p class="eyebrow">Component 05</p>
-          <h2>Testimonial / Proof Block</h2>
-        </div>
-
-        <div class="proof-block">
-          <p>
+</div>
+</details>
+</div>
+</section>
+<!-- Component 05 -->
+<section class="component-demo" id="proof-block">
+<div class="component-label">
+<p class="eyebrow">Component 05</p>
+<h2>Testimonial / Proof Block</h2>
+</div>
+<div class="preview-panel"><div class="preview-heading"><span>Live preview</span><span class="preview-status">Component demo</span></div><div class="proof-block">
+<p>
             “Reusable page sections help reduce one-off styling decisions and make campaign pages easier to
             launch, update, and maintain.”
           </p>
-          <span>Marketing production workflow example</span>
-        </div>
-
-        <div class="component-doc">
-          <div class="component-info">
-            <div>
-              <h3>Component purpose</h3>
-              <p>
+<span>Marketing production workflow example</span>
+</div></div>
+<div class="component-doc">
+<div class="component-info">
+<div>
+<h3>Component purpose</h3>
+<p>
                 Use this proof block for testimonials, credibility statements, editorial quotes,
                 customer feedback, or marketing proof points.
               </p>
-            </div>
-
-            <div>
-              <h3>Editable fields</h3>
-              <ul class="field-list">
-                <li><code>quote</code></li>
-                <li><code>source</code></li>
-                <li><code>source_detail</code></li>
-              </ul>
-            </div>
-          </div>
-
-          <details class="component-details">
-            <summary>Show proof block component code</summary>
-
-            <div class="component-code-panel">
-              <div class="component-code-header">
-                <h3>Proof block component code</h3>
-                <button class="copy-btn" type="button" data-copy-target="proof-component">Copy code</button>
-              </div>
-
-              <pre><code id="proof-component">&lt;section class="component-proof"&gt;
+</div>
+<div>
+<h3>Editable fields</h3>
+<ul class="field-list">
+<li><code>quote</code></li>
+<li><code>source</code></li>
+<li><code>source_detail</code></li>
+</ul>
+</div>
+</div>
+<details class="component-details">
+<summary>View code example</summary>
+<div class="component-code-panel">
+<div class="component-code-header">
+<h3>Proof block component code</h3>
+<button class="copy-btn" data-copy-target="proof-component" type="button">Copy code</button>
+</div>
+<pre><code id="proof-component">&lt;section class="component-proof"&gt;
   &lt;blockquote&gt;
     “{{ quote }}”
   &lt;/blockquote&gt;
 
   &lt;p&gt;{{ source }}&lt;/p&gt;
 &lt;/section&gt;</code></pre>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- Component 06 -->
-      <section class="component-demo">
-        <div class="component-label">
-          <p class="eyebrow">Component 06</p>
-          <h2>FAQ Accordion Pattern</h2>
-        </div>
-
-        <div class="faq-list">
-          <details>
-            <summary>How would this work in a CMS?</summary>
-            <p>
+</div>
+</details>
+</div>
+</section>
+<!-- Component 06 -->
+<section class="component-demo" id="faq">
+<div class="component-label">
+<p class="eyebrow">Component 06</p>
+<h2>FAQ Accordion Pattern</h2>
+</div>
+<div class="preview-panel"><div class="preview-heading"><span>Live preview</span><span class="preview-status">Component demo</span></div><div class="faq-list">
+<details>
+<summary>How would this work in a CMS?</summary>
+<p>
               Each section could map to a reusable content block, template partial, or editable component field group.
             </p>
-          </details>
-
-          <details>
-            <summary>Why build components instead of one-off pages?</summary>
-            <p>
+</details>
+<details>
+<summary>Why build components instead of one-off pages?</summary>
+<p>
               Components help improve consistency, reduce duplicate styling, and make it easier for marketing teams
               to launch pages quickly.
             </p>
-          </details>
-
-          <details>
-            <summary>Can these sections be adapted for different campaigns?</summary>
-            <p>
+</details>
+<details>
+<summary>Can these sections be adapted for different campaigns?</summary>
+<p>
               Yes. The structure is intentionally flexible so the same layout patterns can support different offers,
               products, services, or lead-generation goals.
             </p>
-          </details>
-        </div>
-
-        <div class="component-doc">
-          <div class="component-info">
-            <div>
-              <h3>Component purpose</h3>
-              <p>
+</details>
+</div></div>
+<div class="component-doc">
+<div class="component-info">
+<div>
+<h3>Component purpose</h3>
+<p>
                 Use this FAQ pattern to answer common questions while keeping longer pages easier to scan.
                 It works well for landing pages, product pages, and educational content.
               </p>
-            </div>
-
-            <div>
-              <h3>Editable fields</h3>
-              <ul class="field-list">
-                <li><code>question</code></li>
-                <li><code>answer</code></li>
-              </ul>
-            </div>
-          </div>
-
-          <details class="component-details">
-            <summary>Show FAQ component code</summary>
-
-            <div class="component-code-panel">
-              <div class="component-code-header">
-                <h3>FAQ component code</h3>
-                <button class="copy-btn" type="button" data-copy-target="faq-component">Copy code</button>
-              </div>
-
-              <pre><code id="faq-component">&lt;section class="component-faq"&gt;
+</div>
+<div>
+<h3>Editable fields</h3>
+<ul class="field-list">
+<li><code>question</code></li>
+<li><code>answer</code></li>
+</ul>
+</div>
+</div>
+<details class="component-details">
+<summary>View code example</summary>
+<div class="component-code-panel">
+<div class="component-code-header">
+<h3>FAQ component code</h3>
+<button class="copy-btn" data-copy-target="faq-component" type="button">Copy code</button>
+</div>
+<pre><code id="faq-component">&lt;section class="component-faq"&gt;
   &lt;h2&gt;{{ section_heading }}&lt;/h2&gt;
 
   &lt;details&gt;
@@ -457,105 +400,72 @@
     &lt;p&gt;{{ answer }}&lt;/p&gt;
   &lt;/details&gt;
 &lt;/section&gt;</code></pre>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <!-- Component 07 -->
-      <section class="component-demo">
-        <div class="component-label">
-          <p class="eyebrow">Component 07</p>
-          <h2>Disclaimer Block</h2>
-        </div>
-
-        <div class="disclaimer-block">
-          <h3>Important Information</h3>
-          <p>
+</div>
+</details>
+</div>
+</section>
+<!-- Component 07 -->
+<section class="component-demo" id="disclaimer">
+<div class="component-label">
+<p class="eyebrow">Component 07</p>
+<h2>Disclaimer Block</h2>
+</div>
+<div class="preview-panel"><div class="preview-heading"><span>Live preview</span><span class="preview-status">Component demo</span></div><div class="disclaimer-block">
+<h3>Important Information</h3>
+<p>
             This block is designed for supporting copy, disclaimers, terms, legal notes, or important campaign details.
             It keeps required information visually contained without overwhelming the main page content.
           </p>
-        </div>
-
-        <div class="component-doc">
-          <div class="component-info">
-            <div>
-              <h3>Component purpose</h3>
-              <p>
+</div></div>
+<div class="component-doc">
+<div class="component-info">
+<div>
+<h3>Component purpose</h3>
+<p>
                 Use this block for disclaimers, legal notes, important information, terms,
                 or support copy that needs to remain visible but visually contained.
               </p>
-            </div>
-
-            <div>
-              <h3>Editable fields</h3>
-              <ul class="field-list">
-                <li><code>heading</code></li>
-                <li><code>disclaimer_copy</code></li>
-              </ul>
-            </div>
-          </div>
-
-          <details class="component-details">
-            <summary>Show disclaimer component code</summary>
-
-            <div class="component-code-panel">
-              <div class="component-code-header">
-                <h3>Disclaimer component code</h3>
-                <button class="copy-btn" type="button" data-copy-target="disclaimer-component">Copy code</button>
-              </div>
-
-              <pre><code id="disclaimer-component">&lt;section class="component-disclaimer"&gt;
+</div>
+<div>
+<h3>Editable fields</h3>
+<ul class="field-list">
+<li><code>heading</code></li>
+<li><code>disclaimer_copy</code></li>
+</ul>
+</div>
+</div>
+<details class="component-details">
+<summary>View code example</summary>
+<div class="component-code-panel">
+<div class="component-code-header">
+<h3>Disclaimer component code</h3>
+<button class="copy-btn" data-copy-target="disclaimer-component" type="button">Copy code</button>
+</div>
+<pre><code id="disclaimer-component">&lt;section class="component-disclaimer"&gt;
   &lt;h3&gt;{{ heading }}&lt;/h3&gt;
   &lt;p&gt;{{ disclaimer_copy }}&lt;/p&gt;
 &lt;/section&gt;</code></pre>
-            </div>
-          </details>
-        </div>
-      </section>
-
-      <section class="library-cta">
-        <p class="eyebrow">Case Study</p>
-        <h2>See the strategy behind the component library.</h2>
-        <p>
+</div>
+</details>
+</div>
+</section>
+<section class="library-cta">
+<p class="eyebrow">Case Study</p>
+<h2>See the strategy behind the component library.</h2>
+<p>
           This demo supports a case study focused on reusable front-end systems, CMS-friendly components,
           scalable documentation, and marketing page production workflows.
         </p>
-
-        <div class="button-row">
-          <a class="btn" href="../../case-cms-component-library.html">View Case Study</a>
-          <a class="btn btn-secondary" href="https://github.com/kimmarieval/kimmarieval.github.io/tree/main/projects/cms-component-library" target="_blank">
+<div class="button-row">
+<a class="btn" href="../../case-cms-component-library.html">View Case Study</a>
+<a class="btn btn-secondary" href="https://github.com/kimmarieval/kimmarieval.github.io/tree/main/projects/cms-component-library" target="_blank">
             View code on GitHub
           </a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <p>© 2026 Kim Valish</p>
-    </footer>
-
-    <script>
-      const copyButtons = document.querySelectorAll("[data-copy-target]");
-
-      copyButtons.forEach((button) => {
-        button.addEventListener("click", async () => {
-          const targetId = button.getAttribute("data-copy-target");
-          const codeBlock = document.getElementById(targetId);
-
-          if (!codeBlock) return;
-
-          try {
-            await navigator.clipboard.writeText(codeBlock.innerText);
-            button.innerText = "Copied!";
-            setTimeout(() => {
-              button.innerText = "Copy code";
-            }, 1600);
-          } catch (error) {
-            button.innerText = "Copy failed";
-          }
-        });
-      });
-    </script>
-  </body>
+</div>
+</section>
+</main></div>
+<footer>
+<p>© 2026 Kim Valish</p>
+</footer>
+<p class="visually-hidden" id="copy-status" role="status"></p></body>
 </html>

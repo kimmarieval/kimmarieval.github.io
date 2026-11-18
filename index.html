@@ -1,9 +1,14 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kim Valish | Front-End Web Developer</title>
+    <meta
+      name="description"
+      content="Kim Valish is a Senior Front-End Developer with 15+ years of experience building responsive websites, marketing experiences, and custom web solutions."
+    />
+    <title>Kim Valish | Senior Front-End Developer</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
 
@@ -11,64 +16,180 @@
     <header class="top">
       <h1><a href="index.html">Kim Valish</a></h1>
 
-      <nav>
+      <nav aria-label="Main navigation">
         <a href="projects.html">Projects</a>
-        <a href="resume/Kim_Valish_Frontend_Developer.pdf" target="_blank">Resume</a>
+        <a
+          href="resume/Kim_Valish_Frontend_Developer.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Resume</a>
         <a href="contact.html">Contact</a>
       </nav>
     </header>
 
     <main class="wrap">
-      <section class="home-hero">
-        <p class="eyebrow">Front-End Web Developer</p>
 
-        <h2>Marketing websites, landing pages, and responsive digital experiences built with clarity and care.</h2>
+      <!-- HERO -->
+      <section class="home-hero">
+        <p class="eyebrow">Senior Front-End Developer</p>
+
+        <h2>
+          Thoughtful design.
+          Clean code.
+          Better web experiences.
+        </h2>
 
         <p>
-          I build responsive marketing pages, campaign landing pages, and production-ready web experiences
-          for teams that need clean front-end implementation, thoughtful layout, and reliable design-to-code execution.
+          I'm Kim, a front-end developer with 15+ years of experience
+          creating responsive websites, marketing platforms, and
+          custom digital experiences. I bring together technical
+          development, visual design, and practical problem-solving
+          to build websites that look beautiful, perform reliably,
+          and are easy to maintain.
         </p>
 
         <div class="button-row">
           <a class="btn" href="projects.html">View Projects</a>
-          <a class="btn btn-secondary" href="resume/Kim_Valish_Frontend_Developer.pdf" target="_blank">View Resume</a>
+          <a
+            class="btn btn-secondary"
+            href="resume/Kim_Valish_Frontend_Developer.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >View Resume</a>
         </div>
       </section>
 
+      <!-- CORE STRENGTHS -->
       <section class="home-highlights" aria-label="Core strengths">
+
         <article class="highlight-card">
-          <h3>Marketing Page Development</h3>
+          <h3>Front-End Development</h3>
           <p>
-            Responsive campaign pages, landing pages, and website sections built around clear messaging,
-            CTA flow, and mobile-first usability.
+            Responsive, accessible websites built using HTML,
+            CSS, SCSS, JavaScript, Bootstrap, and modern
+            development workflows.
           </p>
         </article>
 
         <article class="highlight-card">
-          <h3>Design-to-Code Implementation</h3>
+          <h3>CMS & E-Commerce</h3>
           <p>
-            Translation of visual direction into clean HTML, CSS, JavaScript, and CMS-friendly front-end layouts.
+            Custom WordPress development, Drupal,
+            Shopify Liquid, and flexible content-driven
+            web experiences.
           </p>
         </article>
 
         <article class="highlight-card">
-          <h3>Reusable Web Systems</h3>
+          <h3>Design & UX Implementation</h3>
           <p>
-            Modular page sections and maintainable styling patterns that help marketing teams launch faster
-            and stay consistent.
+            Translating creative concepts into polished
+            digital interfaces with thoughtful typography,
+            layout, accessibility, and usability.
           </p>
         </article>
+
       </section>
 
+      <!-- FEATURED WORK -->
       <section class="featured-section">
+
         <div class="section-heading">
           <p class="eyebrow">Featured Work</p>
-          <h2>Selected projects focused on marketing web execution.</h2>
+          <h2>Selected projects.</h2>
         </div>
 
+        <!-- KIM MARIE STUDIO -->
         <article class="card project-card">
-          <div class="project-preview">
-            <span>Campaign Landing Page</span>
+          <div class="project-preview project-preview-image">
+            <img
+              src="images/kim-marie-studio.png"
+              alt="Kim Marie Studio website homepage"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="project-content">
+            <p class="eyebrow">Web Design & Development</p>
+            <h3>Kim Marie Studio</h3>
+
+            <p>
+              Designed and developed a custom website for my
+              independent web design and development studio.
+              Built with HTML, SCSS, JavaScript, and Vite,
+              featuring responsive layouts, service pages,
+              project showcases, and a streamlined contact experience.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>SCSS</span>
+              <span>JavaScript</span>
+              <span>Vite</span>
+              <span>Netlify</span>
+            </div>
+
+            <div class="button-row">
+              <a class="btn" href="case-kim-marie.html">
+                View Case Study
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://kimmariestudio.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Website
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- HARTLEY & CO -->
+        <article class="card project-card">
+          <div class="project-preview project-preview-image">
+            <img
+              src="images/hartley-co.png"
+              alt="Hartley & Co. Shopify storefront homepage"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="project-content">
+            <p class="eyebrow">Shopify Development</p>
+            <h3>Hartley & Co.</h3>
+
+            <p>
+              A Shopify demonstration storefront created to
+              showcase custom theme development and e-commerce
+              implementation. Includes an editorial-style
+              shopping experience, customized product
+              presentation, Liquid templates, and product metafields.
+            </p>
+
+            <div class="tags">
+              <span>Shopify</span>
+              <span>Liquid</span>
+              <span>CSS</span>
+              <span>Metafields</span>
+            </div>
+
+            <div class="button-row">
+             <a class="btn" href="case-hartley.html">
+              View Case Study
+            </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- MARKETING LANDING PAGE -->
+        <article class="card project-card">
+          <div class="project-preview project-preview-image">
+            <img
+              src="images/landing-page.png"
+              alt="The Financial Edge marketing campaign landing page"
+              loading="lazy"
+            />
           </div>
 
           <div class="project-content">
@@ -76,39 +197,124 @@
             <h3>Marketing Campaign Landing Page</h3>
 
             <p>
-              A responsive landing page built to demonstrate marketing-focused page structure,
-              modular sections, CTA placement, and clean front-end implementation.
+              A responsive landing page demonstrating
+              conversion-focused layouts, modular page
+              sections, clear calls to action, and
+              maintainable front-end implementation.
             </p>
 
             <div class="tags">
               <span>HTML</span>
               <span>CSS</span>
               <span>Responsive Design</span>
-              <span>Marketing Pages</span>
+              <span>Marketing</span>
             </div>
 
             <div class="button-row">
-              <a class="btn" href="case-landing-page.html">View case study</a>
-              <a class="btn btn-secondary" href="projects/landing-page-sample/index.html">View live demo</a>
+              <a class="btn" href="case-landing-page.html">
+                View Case Study
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="projects/landing-page-sample/index.html"
+              >View Live Demo</a>
             </div>
           </div>
         </article>
+
+        <!-- CMS COMPONENT LIBRARY -->
+        <article class="card project-card">
+
+          <div class="project-preview project-preview-image">
+            <img
+              src="images/cms-component-library.png"
+              alt="CMS Component Library developer documentation with indigo design tokens and sidebar navigation"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="project-content">
+            <p class="eyebrow">Developer Documentation &amp; Design Systems</p>
+
+            <h3>CMS Component Library</h3>
+
+            <p>
+              An interactive developer documentation site showcasing
+              reusable, CMS-ready marketing components, design tokens,
+              and scalable front-end architecture.
+            </p>
+
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Design Systems</span>
+              <span>CMS</span>
+              <span>Reusable UI</span>
+            </div>
+
+            <div class="button-row">
+              <a
+                class="btn"
+                href="case-cms-component-library.html"
+              >
+                View Case Study
+              </a>
+
+              <a
+                class="btn btn-secondary"
+                href="projects/cms-component-library/index.html"
+              >
+                View Live Demo
+              </a>
+
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/kimmarieval/kimmarieval.github.io/tree/main/projects/cms-component-library"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="button-row" style="justify-content: center; margin-top: 32px;">
+          <a class="btn btn-secondary" href="projects.html">View All Projects</a>
+        </div>
       </section>
 
+      <!-- CAREER -->
       <section class="cta">
-        <p class="eyebrow">Career Focus</p>
-        <h2>Bridging marketing goals and front-end execution.</h2>
+        <p class="eyebrow">Experience & Approach</p>
+
+        <h2>
+          Experience that connects design,
+          technology, and business goals.
+        </h2>
+
         <p>
-          My background combines production web development, responsive layout, CMS implementation,
-          visual design tools, and marketing campaign support — with a focus on building polished,
-          practical pages that teams can launch and maintain.
+          Throughout my career, including my work at Weiss
+          Ratings, I've collaborated with marketing teams,
+          designers, and developers to build production-ready
+          web experiences. I value clean code, strong visual
+          execution, accessibility, and solutions that make
+          websites easier to use and maintain.
         </p>
-        <a class="button" href="contact.html">Contact Me</a>
+
+        <a class="button" href="contact.html">Get in Touch</a>
       </section>
+
     </main>
 
     <footer class="wrap foot">
       <p>© 2026 Kim Valish</p>
+      <nav aria-label="Footer navigation" style="display: flex; flex-wrap: wrap; gap: 16px;">
+        <a href="https://github.com/kimmarieval" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </footer>
   </body>
 </html>

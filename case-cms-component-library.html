@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Case Study | Marketing CMS Component Library</title>
+    <meta name="description" content="An interactive CMS component library featuring design tokens, reusable marketing UI patterns, and developer documentation by Kim Valish." />
+    <title>Case Study | CMS Component Library</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
 
@@ -11,9 +12,9 @@
     <header class="top">
       <h1><a href="index.html">Kim Valish</a></h1>
 
-      <nav>
+      <nav aria-label="Main navigation">
         <a href="projects.html">Projects</a>
-        <a href="resume/Kim_Valish_Frontend_Developer.pdf" target="_blank">Resume</a>
+        <a href="resume/Kim_Valish_Frontend_Developer.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
         <a href="contact.html">Contact</a>
       </nav>
     </header>
@@ -21,39 +22,48 @@
     <main class="wrap">
       <section class="case-hero">
         <p class="eyebrow">Case Study</p>
-        <h2>Marketing CMS Component Library</h2>
+        <h2>CMS Component Library</h2>
         <p>
-          A reusable front-end component system designed to help marketing teams build
-          campaign pages, promotional content, and CMS-driven layouts with more consistency and speed.
+          An interactive developer documentation site showcasing reusable CMS-ready marketing components,
+          centralized design tokens, live previews, and copyable implementation examples.
         </p>
 
         <div class="button-row">
           <a class="btn" href="projects.html">Back to projects</a>
-          <a class="btn btn-secondary" href="projects/cms-component-library/index.html">View live demo</a>
+          <a class="btn btn-secondary" href="projects/cms-component-library/index.html">View Live Demo</a>
+          <a class="btn btn-secondary" href="https://github.com/kimmarieval/kimmarieval.github.io/tree/main/projects/cms-component-library" target="_blank" rel="noopener noreferrer">View Code</a>
         </div>
+      </section>
+
+      <section class="case-visual" aria-label="CMS component library preview">
+        <img
+          src="images/cms-component-library.png"
+          alt="CMS Component Library documentation with indigo sidebar navigation and design token swatches"
+          fetchpriority="high"
+        />
       </section>
 
       <section class="case-meta" aria-label="Project details">
         <div>
           <h3>Role</h3>
-          <p>Front-End Development, UI System Planning, CMS-Friendly Layout Strategy</p>
+          <p>Front-End Development, Design Systems, Developer Documentation</p>
         </div>
 
         <div>
           <h3>Tools</h3>
-          <p>HTML5, CSS, Responsive Layout, GitHub Pages</p>
+          <p>HTML5, CSS3, JavaScript, GitHub Pages</p>
         </div>
 
         <div>
           <h3>Focus</h3>
-          <p>Reusable sections, scalable page structure, marketing production workflows</p>
+          <p>Reusable UI, design tokens, interactive documentation, CMS workflows</p>
         </div>
       </section>
 
       <section class="case-section">
         <div class="section-heading">
           <p class="eyebrow">Overview</p>
-          <h2>Reusable sections for faster marketing page production.</h2>
+          <h2>From reusable marketing sections to an interactive design system.</h2>
         </div>
 
         <div class="card case-card">
@@ -64,8 +74,9 @@
           </p>
 
           <p>
-            The goal was to create a set of flexible front-end sections that could be mixed and matched
-            across landing pages, product promotions, evergreen content, and lead-generation pages.
+            The original component collection evolved into a dedicated documentation experience where developers
+            can explore seven reusable patterns, review editable CMS fields, and copy template examples
+            for adaptation to their own campaign workflows.
           </p>
         </div>
       </section>
@@ -88,16 +99,16 @@
       <section class="case-section">
         <div class="section-heading">
           <p class="eyebrow">Solution</p>
-          <h2>A modular system of CMS-friendly marketing components.</h2>
+          <h2>A documented, modular system of CMS-friendly components.</h2>
         </div>
 
         <div class="card case-card">
           <ul>
-            <li>Created reusable section patterns for common campaign and marketing page needs.</li>
-            <li>Structured components with clear content hierarchy and consistent spacing.</li>
-            <li>Designed sections to work independently or as part of a longer landing page.</li>
+            <li>Created seven reusable section patterns with live previews and editable field documentation.</li>
+            <li>Centralized color, typography, spacing, and border-radius tokens to support consistent styling.</li>
+            <li>Added sidebar navigation, active section tracking, and a component index for easy discovery.</li>
             <li>Focused on responsive behavior so each section adapts cleanly on smaller screens.</li>
-            <li>Kept the system lightweight and maintainable for production-style web workflows.</li>
+            <li>Added collapsible code examples and JavaScript-powered copy controls for snippets and color values.</li>
           </ul>
         </div>
       </section>
@@ -131,10 +142,15 @@
           </article>
 
           <article class="highlight-card">
-            <h3>CTA Banner</h3>
+            <h3>Promo Bar</h3>
             <p>
-              A focused conversion section designed to reinforce the page goal and guide next steps.
+              A compact announcement or promotional section with a focused call to action.
             </p>
+          </article>
+
+          <article class="highlight-card">
+            <h3>Testimonial / Proof Block</h3>
+            <p>A reusable pattern for quotes, credibility statements, and campaign proof points.</p>
           </article>
 
           <article class="highlight-card">
@@ -162,26 +178,27 @@
         <div class="card case-card">
           <ul>
             <li>Used semantic HTML sections so each component has a clear content purpose.</li>
-            <li>Planned component spacing and typography to reduce one-off styling decisions.</li>
+            <li>Defined shared CSS design tokens to reduce one-off styling decisions.</li>
             <li>Created patterns that can be adapted for different marketing campaigns without redesigning from scratch.</li>
-            <li>Prioritized simple, readable CSS that supports long-term maintenance.</li>
+            <li>Separated the documentation styles and JavaScript from the main portfolio to keep the demo maintainable.</li>
             <li>Kept the structure CMS-friendly so sections could map to reusable templates or snippets.</li>
+            <li>Used native disclosure elements and keyboard-operable buttons for interactive documentation.</li>
           </ul>
         </div>
       </section>
 
       <section class="case-section">
         <div class="section-heading">
-          <p class="eyebrow">Next Steps</p>
-          <h2>How this project could expand in a production environment.</h2>
+          <p class="eyebrow">Outcome &amp; Future Enhancements</p>
+          <h2>A working documentation demo with room to grow.</h2>
         </div>
 
         <div class="card case-card">
           <ul>
-            <li>Build a live demo page showing all components in one reusable library view.</li>
-            <li>Add code examples for each component to demonstrate implementation patterns.</li>
+            <li>Delivered a standalone documentation demo with seven component previews, shared tokens, and copyable template examples.</li>
+            <li>Future enhancement: integrate the patterns with a production CMS and validate accessibility across browsers and devices.</li>
             <li>Create responsive variants for campaign, ecommerce, and editorial use cases.</li>
-            <li>Refactor the component system into React or CMS snippets for scalable production use.</li>
+            <li>Explore React or platform-specific CMS snippets for scalable production use.</li>
           </ul>
         </div>
       </section>
